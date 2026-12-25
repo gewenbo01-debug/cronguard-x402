@@ -1,0 +1,30 @@
+{
+  "name": "cronguard-x402",
+  "version": "1.0.0",
+  "description": "Deterministic Linux/macOS/CI persistence & anacron/cron/systemd/launchd backdoor auditor via x402 ($0.002 Base USDC), MCP & zero-network CLI.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "cronguard-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "anacron-backdoor",
+    "cron-security",
+    "systemd-audit",
+    "launchd-scanner",
+    "persistence-audit",
+    "supply-chain-security",
+    "x402",
+    "mcp",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
