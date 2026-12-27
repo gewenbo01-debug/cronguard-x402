@@ -1,5 +1,7 @@
 # CronGuard x402 · Anacron, Cron, Systemd & CI Persistence Auditor
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-cronguard-x402-85b55287/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-cronguard-x402-85b55287)
+
 Deterministic, zero-dependency persistence backdoor & baseline drift scanner for `/etc/anacrontab`, `crontab`, `systemd` units, macOS `LaunchAgents`, shell startup hooks, and GitHub Actions workflows.
 
 ## Links
